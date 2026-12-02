@@ -38,6 +38,14 @@ class one_second_task extends \core\task\scheduled_task {
     }
 
     /**
+     * Describe what the task does
+     */
+    #[\Override]
+    public function get_description(): ?string {
+        return get_string('one_second_task_desc', 'tool_testtasks');
+    }
+
+    /**
      * Execute task
      */
     public function execute() {
