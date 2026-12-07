@@ -46,4 +46,19 @@ $callbacks = [
         'callback' => [\tool_testtasks\hooks\task_hook_callbacks::class, 'adhoc_task_complete'],
         'priority' => 500,
     ],
+    [
+        'hook' => \core\hook\before_schema_change::class,
+        'callback' => [\tool_testtasks\hooks\upgrade_hook_callbacks::class, 'before_schema_change'],
+        'priority' => 500,
+    ],
+    [
+        'hook' => \core\hook\after_upgrade_complete::class,
+        'callback' => [\tool_testtasks\hooks\upgrade_hook_callbacks::class, 'after_upgrade_complete'],
+        'priority' => 500,
+    ],
+    [
+        'hook' => \core\hook\after_plugin_uninstalled::class,
+        'callback' => [\tool_testtasks\hooks\upgrade_hook_callbacks::class, 'after_plugin_uninstalled'],
+        'priority' => 500,
+    ],
 ];

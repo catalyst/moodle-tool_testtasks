@@ -39,7 +39,6 @@ class one_thousand_second_task extends \core\task\adhoc_task {
     /**
      * Describe what the task does
      */
-    #[\Override]
     public function get_description(): ?string {
         return get_string('one_thousand_second_task_desc', 'tool_testtasks');
     }

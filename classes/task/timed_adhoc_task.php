@@ -40,7 +40,6 @@ class timed_adhoc_task extends \core\task\adhoc_task {
     /**
      * Describe what the task does, from its custom data
      */
-    #[\Override]
     public function get_description(): ?string {
         $data = $this->get_custom_data();
         if (!isset($data->label, $data->duration, $data->success)) {
